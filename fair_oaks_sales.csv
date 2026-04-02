@@ -1,0 +1,13 @@
+sale_date,address,lat,lon,sqft,price,owner,distance_mi,source
+2026-02-04,"5101 Cocoa Palm Way, Fair Oaks, CA 95628",38.651,-121.268,1831,795900,,0.35,Public Records
+2026-02-02,"5001 Shamrock Dr, Fair Oaks, CA 95628",38.649,-121.272,1900,621000,,0.59,Public Records
+2026-01-07,"8136 Niessen Way, Fair Oaks, CA 95628",38.6525,-121.259,1929,599000,,0.35,Public Records
+2026-01-02,"5437 Elsinore Way, Fair Oaks, CA 95628",38.658,-121.27,1622,507500,,0.35,Public Records
+2025-01-02,"8176 Waikiki Dr, Fair Oaks, CA 95628",38.652,-121.255,1428,430000,,0.56,Public Records
+2024-12-31,"8784 Bluff Ln, Fair Oaks, CA 95628",38.6535,-121.25,1852,551000,,0.79,Public Records
+2024-09-05,"4117 Kenneth Ave, Fair Oaks, CA 95628",38.65,-121.275,2471,1150000,,0.67,Public Records
+2024-01-29,"5758 Hoffman Ln, Fair Oaks, CA 95628",38.6558,-121.2648,3057,1575000,,0.04,Public Records
+2019-08-23,"5800 Hoffman Ln, Fair Oaks, CA 95628",38.6555,-121.2635,3500,735000,,0.06,Public Records
+2019-05-22,"5770 Hoffman Ln, Fair Oaks, CA 95628",38.656,-121.264,3050,799000,,0.06,Public Records
+2015-01-08,"6120 Hoffman Ln, Fair Oaks, CA 95628",38.654,-121.261,3720,730000,,0.21,Public Records
+2011-11-23,"6130 Hoffman Ln, Fair Oaks, CA 95628",38.6538,-121.2608,2601,394000,,0.22,Public Records
